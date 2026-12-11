@@ -1,0 +1,7 @@
+{
+  "versionCode": 4,
+  "versionName": "1.1.1",
+  "apkUrl": "https://github.com/khaledrab2001-lab/ratel/releases/download/v1.1.1/ratel.apk",
+  "notes": "ربط التطبيق بسيرفر التحديثات المجاني على GitHub، مع نفس إمكانيات الكارت.",
+  "mandatory": false
+}
