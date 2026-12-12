@@ -1,7 +1,1 @@
-{
-  "versionCode": 4,
-  "versionName": "1.1.1",
-  "apkUrl": "https://github.com/khaledrab2001-lab/ratel/releases/download/v1.1.1/ratel.apk",
-  "notes": "ربط التطبيق بسيرفر التحديثات المجاني على GitHub، مع نفس إمكانيات الكارت.",
-  "mandatory": false
-}
+{"apkUrl":"https://github.com/khaledrab2001-lab/Ratel/releases/download/v1.3.16/ratel.apk","mandatory":false,"notes":["قص الصمت الطويل بين الآيات عند الحصري وعبد الباسط زي الكارت، من غير قص أي حرف","تشغيل السورة بيكمل في الخلفية مع إشعار تحكم، والسور المحفوظة بتشتغل أوفلاين","اختيار من الإعدادات: دوسة الآية تشغّلها لوحدها أو تكمل لآخر السورة","مراجعة كاملة لملفات صوت الآيات الـ31,180 وإصلاح بدايات وملفات مختلفة الصيغة"],"versionCode":22,"versionName":"1.3.16"}
